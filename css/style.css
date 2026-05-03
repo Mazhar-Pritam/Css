@@ -1,0 +1,85 @@
+body{
+    padding: 0;
+    margin: 0;
+}
+.header{
+    background-image: url('../images/header.jpg');
+}
+.header h1{
+    padding: 30px 0;
+    color: #fff;
+    text-align: center;
+}
+.searchbar{
+    padding-bottom: 25px;
+    padding-left: 80%;
+}
+
+.nav ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+.nav ul li{
+    float: left;
+    box-sizing: border-box;
+    width: 20%;
+    border-left: 1px solid #fff;
+}
+.nav ul li a{
+    display: block;
+    background-color: blueviolet;
+    color: #fff;
+    padding: 10px 0px;
+    text-align: center;
+    text-decoration: none;
+}
+.inner{
+    padding-top: 15px;
+    clear: both;
+}
+.sidebar{
+    width: 30%;
+    float: left;
+}
+.sidebar ul{
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+}
+.sidebar ul li{
+    box-sizing: border-box;
+    width: 100%;
+    border-left: 1px solid #fff;
+}
+.sidebar ul li a{
+    display: block;
+    background-color: rgb(37, 50, 169);
+    color: #fff;
+    padding: 10px 0px;
+    text-align: center;
+    text-decoration: none;
+}
+.main{
+    width: 70%;
+    padding: 0 15px;
+    box-sizing: border-box;
+    float: right;
+}
+.main h1{
+    margin-top: 0;
+}
+
+.footer{
+    clear: both;
+    text-align: center;
+    padding: 15px;
+}
+.footer span{
+    
+    background-image: linear-gradient(#e2adf1, #3d0555, #844ea3);
+    color: #fff;
+    display: inline-block;
+    padding: 15px;
+
+}

@@ -1,0 +1,71 @@
+body {
+    padding: 0;
+    margin: 0;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif ;
+    background-color: lightblue;
+}
+.header {
+    background-image: url(pexels-scottwebb-1029624.jpg); 
+    background-repeat: repeat-x;
+}
+.header h1 {
+    color: red;
+    display:inline-block;
+    margin-left: 50%;
+}
+.search {
+    padding-top: 25px;
+    float: right;
+
+}
+
+.nav ul {
+    list-style-type:none;
+    margin:0;
+    padding:0;
+}
+.nav ul li {
+    float: left;
+    width:25%;
+    box-sizing:border-box;
+    border: 2px solid lawngreen;
+}
+.nav ul li a {
+    text-decoration: none;
+    text-align:center;
+    display:block;
+    padding: 10px;
+}
+.inner {
+    clear:both;
+    margin:0;
+    padding-top:15px;
+}
+.sidebar {
+    width:30%;
+    float:left;
+}
+.nav2 ul {
+    list-style-type:none;
+    margin: 0;
+
+    padding:0;
+}
+.nav2 ul li {
+    width:25%;
+    box-sizing:border-box;
+    border: 2px solid lawngreen;
+}
+.nav2 ul li a {
+    text-decoration: none;
+    text-align:center;
+    display:block;
+    padding: 10px;
+}
+.main {
+    width:70%;
+    float:right;
+}
+.footer {
+    clear:both;
+    text-align:center
